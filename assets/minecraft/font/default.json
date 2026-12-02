@@ -770,6 +770,15 @@
     },
     {
       "type": "bitmap",
+      "file": "minecraft:font/ui/giveaway_gift.png",
+      "ascent": 8,
+      "height": 27,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "minecraft:gui/menu/main.png",
       "ascent": 19,
       "height": 256,
@@ -2008,6 +2017,24 @@
       "height": 256,
       "chars": [
         ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/menu/ytpanel.png",
+      "ascent": 19,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/menu/roulette.png",
+      "ascent": 19,
+      "height": 256,
+      "chars": [
+        ""
       ]
     },
     {
