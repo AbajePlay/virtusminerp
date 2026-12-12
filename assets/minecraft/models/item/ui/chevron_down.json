@@ -1,14 +1,14 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "minecraft:item/ui/chevron_down"
+    "layer0": "minecraft:item/ui/pointer_down"
   },
   "display": {
     "gui": {
-      "translation": [
-        0,
-        -6,
-        0
+      "scale": [
+        2,
+        2,
+        2
       ]
     }
   }
