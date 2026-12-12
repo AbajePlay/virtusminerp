@@ -2048,6 +2048,15 @@
     },
     {
       "type": "bitmap",
+      "file": "minecraft:gui/menu/caseopen5_6.png",
+      "ascent": 19,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "minecraft:gui/menu/kit_view_3.png",
       "ascent": 19,
       "height": 256,
