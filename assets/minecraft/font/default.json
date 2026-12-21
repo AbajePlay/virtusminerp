@@ -479,6 +479,15 @@
     },
     {
       "type": "bitmap",
+      "file": "minecraft:font/stat/candle_icon.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "minecraft:font/board/bar_start.png",
       "ascent": 7,
       "height": 9,
