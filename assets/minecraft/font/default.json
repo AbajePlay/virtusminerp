@@ -1373,24 +1373,6 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:gui/menu/saturn_gifts.png",
-      "ascent": 19,
-      "height": 256,
-      "chars": [
-        ""
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:gui/menu/saturn_king.png",
-      "ascent": 19,
-      "height": 256,
-      "chars": [
-        ""
-      ]
-    },
-    {
-      "type": "bitmap",
       "file": "minecraft:gui/menu/saturn_levels.png",
       "ascent": 19,
       "height": 256,
@@ -3755,15 +3737,6 @@
       "height": 8,
       "chars": [
         ""
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:font/title/ach_saturn_king.png",
-      "ascent": 7,
-      "height": 8,
-      "chars": [
-        ""
       ]
     },
     {
