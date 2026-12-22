@@ -1454,6 +1454,24 @@
     },
     {
       "type": "bitmap",
+      "file": "minecraft:font/prefix/santa_icon.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/ui/santa_hat.png",
+      "ascent": 8,
+      "height": 27,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "minecraft:font/npc/bp.png",
       "ascent": 7,
       "height": 8,
@@ -1900,6 +1918,24 @@
       "height": 64,
       "chars": [
         ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/menu/kit13.png",
+      "ascent": 19,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/menu/privilege11.png",
+      "ascent": 19,
+      "height": 256,
+      "chars": [
+        ""
       ]
     },
     {
