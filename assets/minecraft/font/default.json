@@ -1355,11 +1355,29 @@
     },
     {
       "type": "bitmap",
+      "file": "minecraft:gui/menu/saturn_casket.png",
+      "ascent": 19,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "minecraft:gui/menu/cosmetic_event.png",
       "ascent": 19,
       "height": 256,
       "chars": [
         ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/menu/saturn_casket_view.png",
+      "ascent": 19,
+      "height": 256,
+      "chars": [
+        ""
       ]
     },
     {
