@@ -1364,15 +1364,6 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:gui/menu/saturn_shop.png",
-      "ascent": 19,
-      "height": 256,
-      "chars": [
-        ""
-      ]
-    },
-    {
-      "type": "bitmap",
       "file": "minecraft:gui/menu/cosmetic_event.png",
       "ascent": 19,
       "height": 256,
@@ -2720,15 +2711,6 @@
       "height": 8,
       "chars": [
         ""
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:font/sticker/saturn_king.png",
-      "ascent": 7,
-      "height": 8,
-      "chars": [
-        ""
       ]
     },
     {
