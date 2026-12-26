@@ -1,0 +1,112 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/case_fx/card_common.png",
+      "ascent": 14,
+      "height": 32,
+      "chars": [
+        "\ue000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/case_fx/card_rare.png",
+      "ascent": 14,
+      "height": 32,
+      "chars": [
+        "\ue001"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/case_fx/card_epic.png",
+      "ascent": 14,
+      "height": 32,
+      "chars": [
+        "\ue002"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/case_fx/card_legendary.png",
+      "ascent": 14,
+      "height": 32,
+      "chars": [
+        "\ue003"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/case_fx/frame.png",
+      "ascent": 19,
+      "height": 42,
+      "chars": [
+        "\ue004"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/case_fx/pointer.png",
+      "ascent": 6,
+      "height": 16,
+      "chars": [
+        "\ue005"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/case_fx/rays.png",
+      "ascent": 78,
+      "height": 160,
+      "chars": [
+        "\ue006"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/case_fx/halo.png",
+      "ascent": 46,
+      "height": 96,
+      "chars": [
+        "\ue007"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/case_fx/wave.png",
+      "ascent": 62,
+      "height": 128,
+      "chars": [
+        "\ue008"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/case_fx/beam.png",
+      "ascent": 98,
+      "height": 200,
+      "chars": [
+        "\ue009"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/case_fx/star.png",
+      "ascent": 2,
+      "height": 9,
+      "chars": [
+        "\ue00a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/case_fx/band.png",
+      "ascent": 19,
+      "height": 42,
+      "chars": [
+        "\ue00b"
+      ]
+    }
+  ]
+}
