@@ -1,0 +1,1 @@
+{"textures":{"0":"minecraft:item/npc/clan_hero","particle":"minecraft:item/npc/clan_hero"},"elements":[{"from":[4.94,10.0,4.1],"to":[7.06,13.2,4.2],"faces":{"north":{"uv":[10.4375,6.625,10.6875,7.0],"texture":"#0"}}},{"from":[8.94,10.0,4.1],"to":[11.06,13.2,4.2],"faces":{"north":{"uv":[10.4375,6.625,10.6875,7.0],"texture":"#0"}}}]}

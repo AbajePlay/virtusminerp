@@ -1,0 +1,1 @@
+{"textures":{"0":"minecraft:item/npc/daily_hero","particle":"minecraft:item/npc/daily_hero"},"elements":[{"from":[4.94,10.0,4.1],"to":[7.06,13.2,4.2],"faces":{"north":{"uv":[15.1875,4.5,15.4375,4.875],"texture":"#0"}}},{"from":[8.94,10.0,4.1],"to":[11.06,13.2,4.2],"faces":{"north":{"uv":[15.1875,4.5,15.4375,4.875],"texture":"#0"}}}]}
