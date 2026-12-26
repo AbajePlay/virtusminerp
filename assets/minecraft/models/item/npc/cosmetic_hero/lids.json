@@ -1,1 +1,0 @@
-{"textures":{"0":"minecraft:item/npc/cosmetic_hero","particle":"minecraft:item/npc/cosmetic_hero"},"elements":[{"from":[4.94,10.0,4.1],"to":[7.06,13.2,4.2],"faces":{"north":{"uv":[2.8125,5.125,3.0625,5.5],"texture":"#0"}}},{"from":[8.94,10.0,4.1],"to":[11.06,13.2,4.2],"faces":{"north":{"uv":[2.8125,5.125,3.0625,5.5],"texture":"#0"}}}]}
